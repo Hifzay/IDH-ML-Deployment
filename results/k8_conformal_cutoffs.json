@@ -1,0 +1,17 @@
+{
+    "alpha": 0.1,
+    "calibrated": true,
+    "score": "1 - P(true class)",
+    "fit_subset": "conformal",
+    "n_fit": 7484,
+    "cutoffs": {
+        "lr_no_pheno": 0.23364863030708793,
+        "rf_no_pheno": 0.21377557192999552,
+        "xgb_no_pheno": 0.23461585694832032,
+        "lr_with_pheno": 0.20019305176085167,
+        "rf_with_pheno": 0.21411598106266372,
+        "xgb_with_pheno": 0.2428034144603073,
+        "gru_no_pheno": 0.2223418382167751,
+        "gru_with_pheno": 0.20395179988586765
+    }
+}

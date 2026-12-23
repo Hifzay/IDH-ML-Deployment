@@ -1,0 +1,66 @@
+{
+    "lr_no_pheno": {
+        "model_file": "lr_no_pheno.joblib",
+        "threshold": 0.7372732581693652,
+        "selection_f1": 0.3092105263157895,
+        "selection_subset": "selection",
+        "score_type": "uncalibrated_probability",
+        "model_sha256": "cd79058d0edec648329f58e03e3f3aa4db1eb52f5916465e21a56c359a04a7b0"
+    },
+    "rf_no_pheno": {
+        "model_file": "rf_no_pheno.joblib",
+        "threshold": 0.7440015692159403,
+        "selection_f1": 0.3125519534497091,
+        "selection_subset": "selection",
+        "score_type": "uncalibrated_probability",
+        "model_sha256": "22125d3cb8d60260b0b5e76ebe4360ad663156690d52429284a6f7a6ca17075b"
+    },
+    "xgb_no_pheno": {
+        "model_file": "xgb_no_pheno.joblib",
+        "threshold": 0.7909430861473083,
+        "selection_f1": 0.34006211180124224,
+        "selection_subset": "selection",
+        "score_type": "uncalibrated_probability",
+        "model_sha256": "01946f4f226d355d2f3b4d0ff4b6f156c08915eb59146bfe81c8f07d140676a0"
+    },
+    "lr_with_pheno": {
+        "model_file": "lr_with_pheno.joblib",
+        "threshold": 0.7204430661167895,
+        "selection_f1": 0.30303030303030304,
+        "selection_subset": "selection",
+        "score_type": "uncalibrated_probability",
+        "model_sha256": "0b0221c70a874e433dddfd341704845397c568a3ab18d0621915ab6a01554029"
+    },
+    "rf_with_pheno": {
+        "model_file": "rf_with_pheno.joblib",
+        "threshold": 0.7517923453754617,
+        "selection_f1": 0.31978798586572443,
+        "selection_subset": "selection",
+        "score_type": "uncalibrated_probability",
+        "model_sha256": "1fb21f8d03d7eb5b825e69d8b078b2978659ac724032e27ee9c11c64c82ecc69"
+    },
+    "xgb_with_pheno": {
+        "model_file": "xgb_with_pheno.joblib",
+        "threshold": 0.7959491610527039,
+        "selection_f1": 0.33942558746736295,
+        "selection_subset": "selection",
+        "score_type": "uncalibrated_probability",
+        "model_sha256": "d4372d2af0cfe5a1d07604f3d7aaac1055e4c710063a04a07d7574e045793545"
+    },
+    "gru_no_pheno": {
+        "model_file": "gru_no_pheno.pt",
+        "threshold": 0.8397069573402405,
+        "selection_f1": 0.30237912509593246,
+        "selection_subset": "selection",
+        "score_type": "uncalibrated_probability",
+        "model_sha256": "8184e4df765b3d192d4af22ba943e95c828b86f85a0961c46e4ba88545959f94"
+    },
+    "gru_with_pheno": {
+        "model_file": "gru_with_pheno.pt",
+        "threshold": 0.7040331959724426,
+        "selection_f1": 0.31315935591338145,
+        "selection_subset": "selection",
+        "score_type": "uncalibrated_probability",
+        "model_sha256": "479781906b17b655671fa53ae060c2e7fbc13e141adb6ce2ed8f6fa53560a775"
+    }
+}
