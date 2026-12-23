@@ -1,0 +1,34 @@
+{
+ "features": [
+  "n_hist",
+  "sbp_0",
+  "dbp_0",
+  "map_0",
+  "uf_0",
+  "blood_flow_0",
+  "temp_0",
+  "conductivity_0",
+  "pp_0",
+  "elapsed_min",
+  "sbp_mean",
+  "sbp_std",
+  "sbp_min",
+  "sbp_max",
+  "dbp_mean",
+  "pp_mean",
+  "uf_mean",
+  "hist_span",
+  "sbp_change",
+  "sbp_prev",
+  "gap_prev",
+  "sbp_delta_prev",
+  "sbp_slope10"
+ ],
+ "id_cols": [
+  "anchor_id",
+  "pid",
+  "session_id",
+  "t"
+ ],
+ "label": "label"
+}
